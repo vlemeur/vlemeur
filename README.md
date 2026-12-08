@@ -2,7 +2,6 @@
 
 Senior Machine Learning Engineer. 8 years building and operating production ML at scale for the energy industry: a diagnostic algorithm deployed across the 56 French nuclear reactors, and a 600+ model anomaly detection pipeline covering EDF's thermal fleet (MLflow, Kubernetes, Airflow).
 
-Since November 2026: full-time open-source portfolio on foundation models, each with benchmarked evaluations, tests and CI. Open to senior MLE roles (Paris or remote).
 
 ## Selected projects
 
