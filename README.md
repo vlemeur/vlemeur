@@ -13,7 +13,7 @@ Senior Machine Learning Engineer. 8 years building and operating production ML a
 
 ## How I build
 
-- Benchmarks : every project ships a walk-forward or sealed hold-out evaluation, anti-leakage by construction
+- Benchmarks: every project ships a walk-forward or sealed hold-out evaluation, anti-leakage by construction
 - Reproducible by default: uv + just, locked environments, tests and CI on every repo
 - Cheap evals, real metrics: LLM-as-judge, disk-cached API calls, near-zero-cost reruns
 
