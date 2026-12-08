@@ -1,10 +1,10 @@
 # Vincent LE MEUR
 
-Senior Machine Learning Engineer. 8 years building and operating production ML at scale for the energy industry.
+Senior Machine Learning Engineer. 8 years building and operating production ML at scale for the energy industry (nuclear and thermal).
 
 ## Selected projects
 
-| Project | What it does | Headline |
+| Project | What it does | Result |
 | --- | --- | --- |
 | [hexaload](https://github.com/vlemeur/hexaload) | Day-ahead French load forecasting on RTE open data | Zero-shot time-series foundation model beats RTE's official forecast by 54% MASE (walk-forward) |
 | [orphee-rex](https://github.com/vlemeur/orphee-rex) | Source-cited RAG over French nuclear operating experience (public ASNR corpus) | 0% hallucination (LLM-as-judge), sealed hold-out scored once |
@@ -21,4 +21,4 @@ Senior Machine Learning Engineer. 8 years building and operating production ML a
 
 [LinkedIn](https://www.linkedin.com/in/vincent-le-meur-82246b84/) · vincent.lemeur@protonmail.com · Paris, France
 
-Off-hours I am at the piano: jazz harmony,and a home studio that eventually turned into music-workbench's benchmark bench.
+Off-hours I am at the piano: jazz harmony, and a home studio that eventually turned into music-workbench's benchmark bench.
