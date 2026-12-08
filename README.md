@@ -1,7 +1,6 @@
 # Vincent LE MEUR
 
-Senior Machine Learning Engineer. 8 years building and operating production ML at scale for the energy industry: a diagnostic algorithm deployed across the 56 French nuclear reactors, and a 600+ model anomaly detection pipeline covering EDF's thermal fleet (MLflow, Kubernetes, Airflow).
-
+Senior Machine Learning Engineer. 8 years building and operating production ML at scale for the energy industry.
 
 ## Selected projects
 
